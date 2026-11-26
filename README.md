@@ -1,176 +1,436 @@
-# 👩🏻‍💻 Larissa Kich
+# Adriano Paz
+## Quem sou eu?
 
-**`Desenvolvedora FullStack`**
+> Sou um intusiasta da ciência e tecnologia aficcionado por tudo que há de novidades nestas vertentes.<br/>
+> Também sou amante da cuntura pop seja em quandrinhos/mangás, filmes, séries, música e desenhos/animes.<br/>
+> E por fim, mas não menos importante, sou apaixonado por games e todo o universo que o envolve desde a criação até o gameplay.
 
-Me chamo Larissa Vitória Kich, tenho 20 anos e sou natural do Rio Grande do Sul. Concluí o ensino médio no IFRS, com o curso técnico em informática. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na PUCRS. Sou apaixonada por tecnologia e compartilho meu conhecimento através do meu canal no YouTube "[Larissa Kich](https://www.youtube.com/@larissakich)", onde ensino a criar projetos web, e também através do Instagram, com o perfil chamado "[Dev em Dev](https://www.instagram.com/dev_em_dev/)".
+E é nesta pegada, que eu sempre estive muito envolvido com ciências, tecnologias, games e conteúdo de entreterimento em geral desde que me entendo por gente e sempre estive antenado em tudo que envolva estas áreas.
 
-<p align="left">
-    <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
-        <img 
-            alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
-        />
-    </a>
-    <a href="https://www.youtube.com/@larissakich">
-        <img 
-            alt="youtube views" 
-            title="Vizualizações no YouTube" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"
-        />
-    </a> 
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/Larissakich?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/Larissakich?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
+## Mas, e profissinalmente?
+> Sou Game Designer formado pela Univerdidade Anhembi Morumbi em São Paulo, e atuei como Unity Software Developer por mais de cinco anos em Startup na Coreia do Sul.
 
----
+E não somente isso!
 
-### 🤖 Linguagens e Tecnologias
+Em São Paulo, tenho mais de uma década de experiênca com TI atuando como Analista a Field Services.
+
+Por fim mas não menos importante, também tenho bons conhecimentos em Física e Cálculo do ensino superior já que estudei na Universidade Federal do Pará Bacharelado em Física por três anos.
+
+E por mais que eu não tenha concluído o curso, como já mencionado acima, ciêcias faz parte da minha vida a todo momento a partir de então.
+
+### O que eu sei fazer?
+> Sei muito bem criar um game, seja ela 2D ou 3D seja para PC, mobile - Android/IOS - ou console.
+
+Tenho total domínio em criação de games com o uso da Engine Unity e todo o workflow que agrega o seu uso como animações 2D ou 3D, shaders, mecânica e programação em C#.
+
+Também sou Designer 2D/3D com noções sólidas de UI/UX e especialista em 3D com Maya desde modelagem, texturização, rig, controles e animação.
+
+### Algo mais?
+Sim!
+
+Tenho conhecimento e/ou tive contato com Javascript, css, html, Python e Dart - assim como o Flutter.
+
+## O que você vai encontrar por aqui?
+Principalmente, códigos/assets que podem te ajudar na utilização do Unity desde utilitários a cálculos complexos.
+
+Está em constante atualização - inclusive a documentação.
+
+## Minha Skill
+ <img 
+    align="left" 
+    alt="Unity" 
+    title="Unity"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg"
+/>
 
 <img 
     align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+    alt="C#" 
+    title="C#"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
 />
+
+<img 
+    align="left" 
+    alt="Maya" 
+    title="Maya"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maya/maya-original.svg"
+/>
+
+<img 
+    align="left" 
+    alt="Photoshop" 
+    title="Photoshop"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg"
+/>
+
+
+<img
+    align="left" 
+    alt="Android" 
+    title="Android"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain.svg"
+/>
+
+<img
+    align="left" 
+    alt="IOS" 
+    title="IOS"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg"
+/>
+
+<img 
+    align="left" 
+    alt="Blender" 
+    title="Blender"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg"
+/>
+
+<img
+    align="left" 
+    alt="Claude" 
+    title="Claude"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="Claude Code" 
+    title="Claude Code"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="Codex" 
+    title="Codex"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codex/codex-original.svg" 
+/>
+
 <img 
     align="left" 
     alt="CSS" 
     title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" 
 />
+          
 <img 
     align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+    alt="Dart" 
+    title="Dart"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" 
 />
+          
 <img 
     align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+    alt="Docker" 
+    title="Docker"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
 />
+          
 <img 
     align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+    alt="DotNet" 
+    title="DotNet"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" 
 />
+          
 <img 
     align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
+    alt="DotNet Core" 
+    title="DotNet Core"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" 
 />
+          
 <img 
     align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+    alt="Filezilla" 
+    title="Filezilla"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original.svg" 
 />
+          
 <img 
     align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
+    alt="Firebase" 
+    title="Firebase"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" 
 />
+          
 <img 
     align="left" 
-    alt="SASS" 
-    title="SASS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
+    alt="Flutter" 
+    title="Flutter"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" 
 />
+          
 <img 
     align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
+    alt="Gimp" 
+    title="Gimp"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg" 
 />
-<img 
-    align="left" 
-    alt="Laravel" 
-    title="Laravel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JQuery" 
-    title="JQuery"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
-/>
+          
 <img 
     align="left" 
     alt="Git" 
     title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
+    width="35px" 
+    style="padding-right: 15px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
+          
+<img 
+    align="left" 
+    alt="Github" 
+    title="Github"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Github Copilot" 
+    title="Github Copilot"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcopilot/githubcopilot-plain.svg"
+/>
+          
+<img 
+    align="left" 
+    alt="Google Cloud" 
+    title="Google Cloud"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="html" 
+    title="html"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Illustrator" 
+    title="Illustrator"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Inkscape" 
+    title="Inkscape"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inkscape/inkscape-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Javascript" 
+    title="Javascript"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Jira" 
+    title="Jira"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Linux" 
+    title="Linux"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Matlab" 
+    title="Matlab"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="n8n" 
+    title="n8n"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Notion" 
+    title="Notion"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Nuget" 
+    title="Nuget"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuget/nuget-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Ollama" 
+    title="Ollama"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Opencv" 
+    title="Opencv"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Powershell" 
+    title="Powershell"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" 
+/>
+          
 <img 
     align="left" 
     alt="Python" 
     title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
+    width="35px" 
+    style="padding-right: 15px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
+          
 <img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissakich&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
+    align="left" 
+    alt="React" 
+    title="React"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Slack" 
+    title="Slack"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Trello" 
+    title="Trello"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Typescript" 
+    title="Typescript"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="Visual Studio" 
+    title="Visual Studio"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="vscode" 
+    title="vscode"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
+/>
+          
+<img 
+    align="left" 
+    alt="windows11" 
+    title="windows11"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"
+/>
+          
+                    
