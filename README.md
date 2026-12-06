@@ -1,4 +1,4 @@
-[Português Brasileiro](README_PT-BR.md)
+[Português Brasileiro](README_PT-BR.md) | [한국어](README_KO-KR.md)
 
 # Adriano Paz
 ## Who am I?
