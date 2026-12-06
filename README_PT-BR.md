@@ -44,7 +44,7 @@ Está em constante atualização - inclusive a documentação.
     title="Unity"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original-wordmark.svg"
 />
 
 <img 
@@ -62,7 +62,7 @@ Está em constante atualização - inclusive a documentação.
     title="Maya"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maya/maya-original.svg"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maya/maya-original-wordmark.svg"
 />
 
 <img 
@@ -81,7 +81,7 @@ Está em constante atualização - inclusive a documentação.
     title="Android"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain.svg"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain-wordmark.svg"
 />
 
 <img
@@ -99,7 +99,7 @@ Está em constante atualização - inclusive a documentação.
     title="Blender"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original-wordmark.svg"
 />
 
 <img
@@ -144,7 +144,7 @@ Está em constante atualização - inclusive a documentação.
     title="Dart"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original-wordmark.svg" 
 />
           
 <img 
@@ -153,7 +153,7 @@ Está em constante atualização - inclusive a documentação.
     title="Docker"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" 
 />
           
 <img 
@@ -162,7 +162,7 @@ Está em constante atualização - inclusive a documentação.
     title="DotNet"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original-wordmark.svg" 
 />
           
 <img 
@@ -180,7 +180,7 @@ Está em constante atualização - inclusive a documentação.
     title="Filezilla"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original-wordmark.svg" 
 />
           
 <img 
@@ -189,7 +189,7 @@ Está em constante atualização - inclusive a documentação.
     title="Firebase"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original-wordmark.svg" 
 />
           
 <img 
@@ -216,7 +216,7 @@ Está em constante atualização - inclusive a documentação.
     title="Git"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" 
 />
           
 <img 
@@ -225,7 +225,7 @@ Está em constante atualização - inclusive a documentação.
     title="Github"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" 
 />
           
 <img 
@@ -234,7 +234,7 @@ Está em constante atualização - inclusive a documentação.
     title="Github Copilot"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcopilot/githubcopilot-plain.svg"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcopilot/githubcopilot-plain-wordmark.svg"
 />
           
 <img 
@@ -243,7 +243,7 @@ Está em constante atualização - inclusive a documentação.
     title="Google Cloud"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original-wordmark.svg" 
 />
           
 <img 
@@ -252,7 +252,7 @@ Está em constante atualização - inclusive a documentação.
     title="html"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" 
 />
           
 <img 
@@ -270,7 +270,7 @@ Está em constante atualização - inclusive a documentação.
     title="Inkscape"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inkscape/inkscape-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inkscape/inkscape-original-wordmark.svg" 
 />
           
 <img 
@@ -288,7 +288,7 @@ Está em constante atualização - inclusive a documentação.
     title="Jira"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" 
 />
           
 <img 
@@ -315,7 +315,7 @@ Está em constante atualização - inclusive a documentação.
     title="n8n"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original-wordmark.svg" 
 />
           
 <img 
@@ -333,7 +333,7 @@ Está em constante atualização - inclusive a documentação.
     title="Nuget"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuget/nuget-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuget/nuget-original-wordmark.svg" 
 />
           
 <img 
@@ -351,7 +351,7 @@ Está em constante atualização - inclusive a documentação.
     title="Opencv"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original-wordmark.svg" 
 />
           
 <img 
@@ -369,7 +369,7 @@ Está em constante atualização - inclusive a documentação.
     title="Python"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" 
 />
           
 <img 
@@ -378,7 +378,16 @@ Está em constante atualização - inclusive a documentação.
     title="React"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" 
+/>
+
+<img 
+    align="left" 
+    alt="React" 
+    title="React"
+    width="35px" 
+    style="padding-right: 15px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original-wordmark.svg" />
 />
           
 <img 
@@ -387,7 +396,7 @@ Está em constante atualização - inclusive a documentação.
     title="Slack"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original-wordmark.svg" 
 />
           
 <img 
@@ -396,7 +405,7 @@ Está em constante atualização - inclusive a documentação.
     title="Trello"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original-wordmark.svg" 
 />
           
 <img 
@@ -414,7 +423,7 @@ Está em constante atualização - inclusive a documentação.
     title="Visual Studio"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original-wordmark.svg" 
 />
           
 <img 
@@ -423,7 +432,7 @@ Está em constante atualização - inclusive a documentação.
     title="vscode"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" 
 />
           
 <img 
@@ -432,7 +441,5 @@ Está em constante atualização - inclusive a documentação.
     title="windows11"
     width="35px" 
     style="padding-right: 15px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"
-/>
-          
-                    
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original-wordmark.svg"
+/>                   
