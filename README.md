@@ -1,41 +1,43 @@
+[Português Brasileiro](README_PT-BR.md)
+
 # Adriano Paz
-## Quem sou eu?
+## Who am I?
 
-> Sou um intusiasta da ciência e tecnologia aficcionado por tudo que há de novidades nestas vertentes.<br/>
-> Também sou amante da cuntura pop seja em quandrinhos/mangás, filmes, séries, música e desenhos/animes.<br/>
-> E por fim, mas não menos importante, sou apaixonado por games e todo o universo que o envolve desde a criação até o gameplay.
+> I'm a science and technology enthusiast, fascinated by all the latest developments in these fields.<br/>
+> I'm also a fan of pop culture, whether comics/manga, movies, TV shows, music, or cartoons/anime.<br/>
+> Last but not least, I'm passionate about games and everything around them, from creation to gameplay.
 
-E é nesta pegada, que eu sempre estive muito envolvido com ciências, tecnologias, games e conteúdo de entreterimento em geral desde que me entendo por gente e sempre estive antenado em tudo que envolva estas áreas.
+With this mindset, I've always been deeply involved with science, technology, games, and entertainment in general, for as long as I can remember, and I've always kept up with everything related to these areas.
 
-## Mas, e profissinalmente?
-> Sou Game Designer formado pela Univerdidade Anhembi Morumbi em São Paulo, e atuei como Unity Software Developer por mais de cinco anos em Startup na Coreia do Sul.
+## What about professionally?
+> I'm a Game Designer, graduated from Anhembi Morumbi University in São Paulo, and worked as a Unity Software Developer for over five years at a startup in South Korea.
 
-E não somente isso!
+And that's not all!
 
-Em São Paulo, tenho mais de uma década de experiênca com TI atuando como Analista a Field Services.
+In São Paulo, I have over a decade of IT experience working as a Field Services Analyst.
 
-Por fim mas não menos importante, também tenho bons conhecimentos em Física e Cálculo do ensino superior já que estudei na Universidade Federal do Pará Bacharelado em Física por três anos.
+Last but not least, I also have a good knowledge of university-level Physics and Calculus, having studied for three years toward a Bachelor's degree in Physics at the Federal University of Pará.
 
-E por mais que eu não tenha concluído o curso, como já mencionado acima, ciêcias faz parte da minha vida a todo momento a partir de então.
+Even though I didn't complete the degree, as mentioned above, science has been part of my life ever since.
 
-### O que eu sei fazer?
-> Sei muito bem criar um game, seja ela 2D ou 3D seja para PC, mobile - Android/IOS - ou console.
+### What can I do?
+> I can create games, whether 2D or 3D, for PC, mobile (Android/iOS), or console.
 
-Tenho total domínio em criação de games com o uso da Engine Unity e todo o workflow que agrega o seu uso como animações 2D ou 3D, shaders, mecânica e programação em C#.
+I have complete command of game development using the Unity Engine and the entire workflow that comes with it, including 2D or 3D animation, shaders, mechanics, and C# programming.
 
-Também sou Designer 2D/3D com noções sólidas de UI/UX e especialista em 3D com Maya desde modelagem, texturização, rig, controles e animação.
+I'm also a 2D/3D Designer with solid UI/UX knowledge and a 3D specialist in Maya, from modeling and texturing to rigging, controls, and animation.
 
-### Algo mais?
-Sim!
+### Anything else?
+Yes!
 
-Tenho conhecimento e/ou tive contato com Javascript, css, html, Python e Dart - assim como o Flutter.
+I have knowledge of and/or have worked with JavaScript, CSS, HTML, Python, and Dart—as well as Flutter.
 
-## O que você vai encontrar por aqui?
-Principalmente, códigos/assets que podem te ajudar na utilização do Unity desde utilitários a cálculos complexos.
+## What will you find here?
+Mainly, code/assets that can help you use Unity, from utilities to complex calculations.
 
-Está em constante atualização - inclusive a documentação.
+It's constantly being updated—including the documentation.
 
-## Minha Skill
+### My Skills
  <img 
     align="left" 
     alt="Unity" 
@@ -433,4 +435,4 @@ Está em constante atualização - inclusive a documentação.
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg"
 />
           
-                    
+
