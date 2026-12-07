@@ -344,10 +344,13 @@ It's constantly being updated—including the documentation.
   </tr>
   <tr>
     <td width="280">
+      <img src="assets/icons/cursor.svg" width="24" height="24" align="absmiddle" alt="Cursor" /> <strong>Cursor</strong><br />
+      <img src="assets/bars/40.svg" align="absmiddle" alt="40%" /> <sub><a href="Skill/EN/cursor.md">Details</a></sub>
+    </td>
+    <td width="280">
       <img src="assets/icons/neovim-original.svg" width="24" height="24" align="absmiddle" alt="Neovim" /> <strong>Neovim</strong><br />
       <img src="assets/bars/30.svg" align="absmiddle" alt="30%" /> <sub><a href="Skill/EN/neovim.md">Details</a></sub>
     </td>
-    <td width="280"></td>
     <td width="280"></td>
   </tr>
 </table>

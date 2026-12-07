@@ -344,10 +344,13 @@ JavaScript, CSS, HTML, Python, Dart 및 Flutter에 대한 지식이 있으며 �
   </tr>
   <tr>
     <td width="280">
+      <img src="assets/icons/cursor.svg" width="24" height="24" align="absmiddle" alt="Cursor" /> <strong>Cursor</strong><br />
+      <img src="assets/bars/40.svg" align="absmiddle" alt="40%" /> <sub><a href="Skill/KO-KR/cursor.md">자세히</a></sub>
+    </td>
+    <td width="280">
       <img src="assets/icons/neovim-original.svg" width="24" height="24" align="absmiddle" alt="Neovim" /> <strong>Neovim</strong><br />
       <img src="assets/bars/30.svg" align="absmiddle" alt="30%" /> <sub><a href="Skill/KO-KR/neovim.md">자세히</a></sub>
     </td>
-    <td width="280"></td>
     <td width="280"></td>
   </tr>
 </table>
