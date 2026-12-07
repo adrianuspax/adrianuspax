@@ -39,6 +39,19 @@ Está em constante atualização - inclusive a documentação.
 
 ### Minhas Skills
 
+**Sumário:**
+- [Game Dev & 3D](#game-dev--3d)
+- [Design Gráfico & Sound Design](#design-gráfico--sound-design)
+- [Linguagens de Programação & Marcação](#linguagens-de-programação--marcação)
+- [Ecossistema .NET, Frameworks & Bibliotecas](#ecossistema-net-frameworks--bibliotecas)
+- [IA, Agentes & Automação](#ia-agentes--automação)
+- [IDEs & Editores](#ides--editores)
+- [Versionamento & Terminal](#versionamento--terminal)
+- [Cloud, Infraestrutura, Monitoramento & Dados](#cloud-infraestrutura-monitoramento--dados)
+- [Sistemas Operacionais, Redes & Hardware](#sistemas-operacionais-redes--hardware)
+- [Pacote Microsoft Office](#pacote-microsoft-office)
+- [Produtividade, Comunicação & Suítes](#produtividade-comunicação--suítes)
+
 > Nível de proficiência: **85–100%** Especialista · **65–80%** Avançado · **45–60%** Intermediário · **5–40%** Contato / Básico
 
 #### Game Dev & 3D

@@ -39,6 +39,19 @@ It's constantly being updated—including the documentation.
 
 ### My Skills
 
+**Summary:**
+- [Game Dev & 3D](#game-dev--3d)
+- [Graphic Design & Sound Design](#graphic-design--sound-design)
+- [Programming & Markup Languages](#programming--markup-languages)
+- [.NET Ecosystem, Frameworks & Libraries](#net-ecosystem-frameworks--libraries)
+- [AI, Agents & Automation](#ai-agents--automation)
+- [IDEs & Editors](#ides--editors)
+- [Version Control & Terminal](#version-control--terminal)
+- [Cloud, Infrastructure, Monitoring & Data](#cloud-infrastructure-monitoring--data)
+- [Operating Systems, Networking & Hardware](#operating-systems-networking--hardware)
+- [Microsoft Office Suite](#microsoft-office-suite)
+- [Productivity, Communication & Suites](#productivity-communication--suites)
+
 > Proficiency scale: **85–100%** Expert · **65–80%** Proficient · **45–60%** Intermediate · **5–40%** Familiar
 
 #### Game Dev & 3D
