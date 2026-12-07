@@ -46,15 +46,15 @@ It's constantly being updated—including the documentation.
 <table>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" width="24" height="24" align="absmiddle" alt="Unity" /> <strong>Unity</strong><br />
+      <img src="assets/icons/unity-original.svg" width="24" height="24" align="absmiddle" alt="Unity" /> <strong>Unity</strong><br />
       <img src="assets/bars/95.svg" alt="95%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="24" height="24" align="absmiddle" alt="C# (for Unity)" /> <strong>C# (for Unity)</strong><br />
+      <img src="assets/icons/csharp-original.svg" width="24" height="24" align="absmiddle" alt="C# (for Unity)" /> <strong>C# (for Unity)</strong><br />
       <img src="assets/bars/90.svg" alt="90%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maya/maya-original.svg" width="24" height="24" align="absmiddle" alt="Maya" /> <strong>Maya</strong><br />
+      <img src="assets/icons/maya-original.svg" width="24" height="24" align="absmiddle" alt="Maya" /> <strong>Maya</strong><br />
       <img src="assets/bars/85.svg" alt="85%" />
     </td>
   </tr>
@@ -64,11 +64,11 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/80.svg" alt="80%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="24" height="24" align="absmiddle" alt="Blender" /> <strong>Blender</strong><br />
+      <img src="assets/icons/blender-original.svg" width="24" height="24" align="absmiddle" alt="Blender" /> <strong>Blender</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unrealengine/unrealengine-original.svg" width="24" height="24" align="absmiddle" alt="Unreal Engine" /> <strong>Unreal Engine</strong><br />
+      <img src="assets/icons/unrealengine-original.svg" width="24" height="24" align="absmiddle" alt="Unreal Engine" /> <strong>Unreal Engine</strong><br />
       <img src="assets/bars/20.svg" alt="20%" />
     </td>
   </tr>
@@ -79,15 +79,15 @@ It's constantly being updated—including the documentation.
 <table>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" width="24" height="24" align="absmiddle" alt="Photoshop" /> <strong>Photoshop</strong><br />
+      <img src="assets/icons/photoshop-original.svg" width="24" height="24" align="absmiddle" alt="Photoshop" /> <strong>Photoshop</strong><br />
       <img src="assets/bars/90.svg" alt="90%" />
     </td>
     <td width="280">
-      <img src="https://cdn.simpleicons.org/audacity" width="24" height="24" align="absmiddle" alt="Audacity" /> <strong>Audacity</strong><br />
+      <img src="assets/icons/audacity.svg" width="24" height="24" align="absmiddle" alt="Audacity" /> <strong>Audacity</strong><br />
       <img src="assets/bars/80.svg" alt="80%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg" width="24" height="24" align="absmiddle" alt="Illustrator" /> <strong>Illustrator</strong><br />
+      <img src="assets/icons/illustrator-original.svg" width="24" height="24" align="absmiddle" alt="Illustrator" /> <strong>Illustrator</strong><br />
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
   </tr>
@@ -97,11 +97,11 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg" width="24" height="24" align="absmiddle" alt="GIMP" /> <strong>GIMP</strong><br />
+      <img src="assets/icons/gimp-original.svg" width="24" height="24" align="absmiddle" alt="GIMP" /> <strong>GIMP</strong><br />
       <img src="assets/bars/40.svg" alt="40%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inkscape/inkscape-original.svg" width="24" height="24" align="absmiddle" alt="Inkscape" /> <strong>Inkscape</strong><br />
+      <img src="assets/icons/inkscape-original.svg" width="24" height="24" align="absmiddle" alt="Inkscape" /> <strong>Inkscape</strong><br />
       <img src="assets/bars/35.svg" alt="35%" />
     </td>
   </tr>
@@ -112,21 +112,21 @@ It's constantly being updated—including the documentation.
 <table>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="24" height="24" align="absmiddle" alt="HTML" /> <strong>HTML</strong><br />
+      <img src="assets/icons/html5-original.svg" width="24" height="24" align="absmiddle" alt="HTML" /> <strong>HTML</strong><br />
       <img src="assets/bars/90.svg" alt="90%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg" width="24" height="24" align="absmiddle" alt="Markdown" /> <strong>Markdown</strong><br />
+      <img src="assets/icons/markdown-original.svg" width="24" height="24" align="absmiddle" alt="Markdown" /> <strong>Markdown</strong><br />
       <img src="assets/bars/90.svg" alt="90%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="24" height="24" align="absmiddle" alt="C#" /> <strong>C#</strong><br />
+      <img src="assets/icons/csharp-original.svg" width="24" height="24" align="absmiddle" alt="C#" /> <strong>C#</strong><br />
       <img src="assets/bars/85.svg" alt="85%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="24" height="24" align="absmiddle" alt="Dart" /> <strong>Dart</strong><br />
+      <img src="assets/icons/dart-original.svg" width="24" height="24" align="absmiddle" alt="Dart" /> <strong>Dart</strong><br />
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
     <td width="280">
@@ -134,13 +134,13 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="24" height="24" align="absmiddle" alt="JavaScript" /> <strong>JavaScript</strong><br />
+      <img src="assets/icons/javascript-original.svg" width="24" height="24" align="absmiddle" alt="JavaScript" /> <strong>JavaScript</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" width="24" height="24" align="absmiddle" alt="CSS" /> <strong>CSS</strong><br />
+      <img src="assets/icons/css-original.svg" width="24" height="24" align="absmiddle" alt="CSS" /> <strong>CSS</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
@@ -148,17 +148,17 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="24" height="24" align="absmiddle" alt="TypeScript" /> <strong>TypeScript</strong><br />
+      <img src="assets/icons/typescript-original.svg" width="24" height="24" align="absmiddle" alt="TypeScript" /> <strong>TypeScript</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="24" height="24" align="absmiddle" alt="Python" /> <strong>Python</strong><br />
+      <img src="assets/icons/python-original.svg" width="24" height="24" align="absmiddle" alt="Python" /> <strong>Python</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="24" height="24" align="absmiddle" alt="MATLAB" /> <strong>MATLAB</strong><br />
+      <img src="assets/icons/matlab-original.svg" width="24" height="24" align="absmiddle" alt="MATLAB" /> <strong>MATLAB</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
     <td width="280"></td>
@@ -170,25 +170,25 @@ It's constantly being updated—including the documentation.
 <table>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-original.svg" width="24" height="24" align="absmiddle" alt=".NET" /> <strong>.NET</strong><br />
+      <img src="assets/icons/dot-net-original.svg" width="24" height="24" align="absmiddle" alt=".NET" /> <strong>.NET</strong><br />
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="24" height="24" align="absmiddle" alt="Flutter" /> <strong>Flutter</strong><br />
+      <img src="assets/icons/flutter-original.svg" width="24" height="24" align="absmiddle" alt="Flutter" /> <strong>Flutter</strong><br />
       <img src="assets/bars/60.svg" alt="60%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dot-net/dot-net-plain.svg" width="24" height="24" align="absmiddle" alt=".NET Framework" /> <strong>.NET Framework</strong><br />
+      <img src="assets/icons/dot-net-plain.svg" width="24" height="24" align="absmiddle" alt=".NET Framework" /> <strong>.NET Framework</strong><br />
       <img src="assets/bars/55.svg" alt="55%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="24" height="24" align="absmiddle" alt=".NET Core" /> <strong>.NET Core</strong><br />
+      <img src="assets/icons/dotnetcore-original.svg" width="24" height="24" align="absmiddle" alt=".NET Core" /> <strong>.NET Core</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" width="24" height="24" align="absmiddle" alt="Django" /> <strong>Django</strong><br />
+      <img src="assets/icons/django-plain.svg" width="24" height="24" align="absmiddle" alt="Django" /> <strong>Django</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
@@ -198,21 +198,21 @@ It's constantly being updated—including the documentation.
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" align="absmiddle" alt="React" /> <strong>React</strong><br />
+      <img src="assets/icons/react-original.svg" width="24" height="24" align="absmiddle" alt="React" /> <strong>React</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" width="24" height="24" align="absmiddle" alt="React Native" /> <strong>React Native</strong><br />
+      <img src="assets/icons/reactnative-original.svg" width="24" height="24" align="absmiddle" alt="React Native" /> <strong>React Native</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="24" height="24" align="absmiddle" alt="Angular" /> <strong>Angular</strong><br />
+      <img src="assets/icons/angular-original.svg" width="24" height="24" align="absmiddle" alt="Angular" /> <strong>Angular</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="24" height="24" align="absmiddle" alt="OpenCV" /> <strong>OpenCV</strong><br />
+      <img src="assets/icons/opencv-original.svg" width="24" height="24" align="absmiddle" alt="OpenCV" /> <strong>OpenCV</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
     <td width="280">
@@ -228,7 +228,7 @@ It's constantly being updated—including the documentation.
 <table>
   <tr>
     <td width="280">
-      <img src="https://cdn.simpleicons.org/googlegemini" width="24" height="24" align="absmiddle" alt="Gemini" /> <strong>Gemini</strong><br />
+      <img src="assets/icons/googlegemini.svg" width="24" height="24" align="absmiddle" alt="Gemini" /> <strong>Gemini</strong><br />
       <img src="assets/bars/90.svg" alt="90%" />
     </td>
     <td width="280">
@@ -236,17 +236,17 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/85.svg" alt="85%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubcopilot/githubcopilot-plain.svg" width="24" height="24" align="absmiddle" alt="GitHub Copilot" /> <strong>GitHub Copilot</strong><br />
+      <img src="assets/icons/githubcopilot-plain.svg" width="24" height="24" align="absmiddle" alt="GitHub Copilot" /> <strong>GitHub Copilot</strong><br />
       <img src="assets/bars/75.svg" alt="75%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="assets/icons/antigravity-cli.svg" width="24" height="24" align="absmiddle" alt="Antigravity CLI" /> <strong>Antigravity CLI</strong><br />
+      <img src="assets/icons/antigravity.svg" width="24" height="24" align="absmiddle" alt="Antigravity CLI" /> <strong>Antigravity CLI</strong><br />
       <img src="assets/bars/75.svg" alt="75%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claude/claude-original.svg" width="24" height="24" align="absmiddle" alt="Claude" /> <strong>Claude</strong><br />
+      <img src="assets/icons/claude-original.svg" width="24" height="24" align="absmiddle" alt="Claude" /> <strong>Claude</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
@@ -256,29 +256,29 @@ It's constantly being updated—including the documentation.
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codex/codex-original.svg" width="24" height="24" align="absmiddle" alt="Codex" /> <strong>Codex</strong><br />
+      <img src="assets/icons/codex-original.svg" width="24" height="24" align="absmiddle" alt="Codex" /> <strong>Codex</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg" width="24" height="24" align="absmiddle" alt="Ollama" /> <strong>Ollama</strong><br />
+      <img src="assets/icons/ollama-original.svg" width="24" height="24" align="absmiddle" alt="Ollama" /> <strong>Ollama</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
-      <img src="https://cdn.simpleicons.org/deepseek" width="24" height="24" align="absmiddle" alt="DeepSeek" /> <strong>DeepSeek</strong><br />
+      <img src="assets/icons/deepseek.svg" width="24" height="24" align="absmiddle" alt="DeepSeek" /> <strong>DeepSeek</strong><br />
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg" width="24" height="24" align="absmiddle" alt="Claude Code" /> <strong>Claude Code</strong><br />
+      <img src="assets/icons/claudecode-original.svg" width="24" height="24" align="absmiddle" alt="Claude Code" /> <strong>Claude Code</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="assets/icons/unity-cli.svg" width="24" height="24" align="absmiddle" alt="Unity CLI" /> <strong>Unity CLI</strong><br />
+      <img src="assets/icons/unity-original.svg" width="24" height="24" align="absmiddle" alt="Unity CLI" /> <strong>Unity CLI</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" width="24" height="24" align="absmiddle" alt="n8n" /> <strong>n8n</strong><br />
+      <img src="assets/icons/n8n-original.svg" width="24" height="24" align="absmiddle" alt="n8n" /> <strong>n8n</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
   </tr>
@@ -289,11 +289,11 @@ It's constantly being updated—including the documentation.
 <table>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" width="24" height="24" align="absmiddle" alt="Visual Studio" /> <strong>Visual Studio</strong><br />
+      <img src="assets/icons/visualstudio-original.svg" width="24" height="24" align="absmiddle" alt="Visual Studio" /> <strong>Visual Studio</strong><br />
       <img src="assets/bars/80.svg" alt="80%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="24" height="24" align="absmiddle" alt="Visual Studio Code" /> <strong>Visual Studio Code</strong><br />
+      <img src="assets/icons/vscode-original.svg" width="24" height="24" align="absmiddle" alt="Visual Studio Code" /> <strong>Visual Studio Code</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
@@ -303,25 +303,25 @@ It's constantly being updated—including the documentation.
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rider/rider-original.svg" width="24" height="24" align="absmiddle" alt="Rider" /> <strong>Rider</strong><br />
+      <img src="assets/icons/rider-original.svg" width="24" height="24" align="absmiddle" alt="Rider" /> <strong>Rider</strong><br />
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg" width="24" height="24" align="absmiddle" alt="Xcode" /> <strong>Xcode</strong><br />
+      <img src="assets/icons/xcode-original.svg" width="24" height="24" align="absmiddle" alt="Xcode" /> <strong>Xcode</strong><br />
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="24" height="24" align="absmiddle" alt="Android Studio" /> <strong>Android Studio</strong><br />
+      <img src="assets/icons/androidstudio-original.svg" width="24" height="24" align="absmiddle" alt="Android Studio" /> <strong>Android Studio</strong><br />
       <img src="assets/bars/60.svg" alt="60%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" width="24" height="24" align="absmiddle" alt="IntelliJ IDEA" /> <strong>IntelliJ IDEA</strong><br />
+      <img src="assets/icons/intellij-original.svg" width="24" height="24" align="absmiddle" alt="IntelliJ IDEA" /> <strong>IntelliJ IDEA</strong><br />
       <img src="assets/bars/45.svg" alt="45%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" width="24" height="24" align="absmiddle" alt="PyCharm" /> <strong>PyCharm</strong><br />
+      <img src="assets/icons/pycharm-original.svg" width="24" height="24" align="absmiddle" alt="PyCharm" /> <strong>PyCharm</strong><br />
       <img src="assets/bars/40.svg" alt="40%" />
     </td>
     <td width="280">
@@ -331,7 +331,7 @@ It's constantly being updated—including the documentation.
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" width="24" height="24" align="absmiddle" alt="Neovim" /> <strong>Neovim</strong><br />
+      <img src="assets/icons/neovim-original.svg" width="24" height="24" align="absmiddle" alt="Neovim" /> <strong>Neovim</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
     <td width="280"></td>
@@ -348,11 +348,11 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/90.svg" alt="90%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="24" height="24" align="absmiddle" alt="GitHub" /> <strong>GitHub</strong><br />
+      <img src="assets/icons/github-original.svg" width="24" height="24" align="absmiddle" alt="GitHub" /> <strong>GitHub</strong><br />
       <img src="assets/bars/80.svg" alt="80%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24" height="24" align="absmiddle" alt="Git" /> <strong>Git</strong><br />
+      <img src="assets/icons/git-original.svg" width="24" height="24" align="absmiddle" alt="Git" /> <strong>Git</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
   </tr>
@@ -362,25 +362,25 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="24" height="24" align="absmiddle" alt="PowerShell" /> <strong>PowerShell</strong><br />
+      <img src="assets/icons/powershell-original.svg" width="24" height="24" align="absmiddle" alt="PowerShell" /> <strong>PowerShell</strong><br />
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="24" height="24" align="absmiddle" alt="Bash" /> <strong>Bash</strong><br />
+      <img src="assets/icons/bash-original.svg" width="24" height="24" align="absmiddle" alt="Bash" /> <strong>Bash</strong><br />
       <img src="assets/bars/65.svg" alt="65%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="24" height="24" align="absmiddle" alt="GitHub Actions" /> <strong>GitHub Actions</strong><br />
+      <img src="assets/icons/githubactions-original.svg" width="24" height="24" align="absmiddle" alt="GitHub Actions" /> <strong>GitHub Actions</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
     <td width="280">
-      <img src="assets/icons/unity-vcs.svg" width="24" height="24" align="absmiddle" alt="Unity Version Control" /> <strong>Unity Version Control</strong><br />
+      <img src="assets/icons/unity-original.svg" width="24" height="24" align="absmiddle" alt="Unity Version Control" /> <strong>Unity Version Control</strong><br />
       <img src="assets/bars/30.svg" alt="30%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" width="24" height="24" align="absmiddle" alt="GitLab" /> <strong>GitLab</strong><br />
+      <img src="assets/icons/gitlab-original.svg" width="24" height="24" align="absmiddle" alt="GitLab" /> <strong>GitLab</strong><br />
       <img src="assets/bars/10.svg" alt="10%" />
     </td>
   </tr>
@@ -395,25 +395,25 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original.svg" width="24" height="24" align="absmiddle" alt="FileZilla" /> <strong>FileZilla</strong><br />
+      <img src="assets/icons/filezilla-original.svg" width="24" height="24" align="absmiddle" alt="FileZilla" /> <strong>FileZilla</strong><br />
       <img src="assets/bars/60.svg" alt="60%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="24" height="24" align="absmiddle" alt="Google Cloud" /> <strong>Google Cloud</strong><br />
+      <img src="assets/icons/googlecloud-original.svg" width="24" height="24" align="absmiddle" alt="Google Cloud" /> <strong>Google Cloud</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="24" height="24" align="absmiddle" alt="Microsoft Azure" /> <strong>Microsoft Azure</strong><br />
+      <img src="assets/icons/azure-original.svg" width="24" height="24" align="absmiddle" alt="Microsoft Azure" /> <strong>Microsoft Azure</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="24" height="24" align="absmiddle" alt="Firebase" /> <strong>Firebase</strong><br />
+      <img src="assets/icons/firebase-original.svg" width="24" height="24" align="absmiddle" alt="Firebase" /> <strong>Firebase</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="24" height="24" align="absmiddle" alt="Docker" /> <strong>Docker</strong><br />
+      <img src="assets/icons/docker-original.svg" width="24" height="24" align="absmiddle" alt="Docker" /> <strong>Docker</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
   </tr>
@@ -423,17 +423,17 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" width="24" height="24" align="absmiddle" alt="Grafana" /> <strong>Grafana</strong><br />
+      <img src="assets/icons/grafana-original.svg" width="24" height="24" align="absmiddle" alt="Grafana" /> <strong>Grafana</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="24" height="24" align="absmiddle" alt="AWS" /> <strong>AWS</strong><br />
+      <img src="assets/icons/amazonwebservices-original.svg" width="24" height="24" align="absmiddle" alt="AWS" /> <strong>AWS</strong><br />
       <img src="assets/bars/40.svg" alt="40%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="24" height="24" align="absmiddle" alt="SQL / MySQL" /> <strong>SQL / MySQL</strong><br />
+      <img src="assets/icons/mysql-original.svg" width="24" height="24" align="absmiddle" alt="SQL / MySQL" /> <strong>SQL / MySQL</strong><br />
       <img src="assets/bars/40.svg" alt="40%" />
     </td>
     <td width="280"></td>
@@ -446,11 +446,11 @@ It's constantly being updated—including the documentation.
 <table>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="24" height="24" align="absmiddle" alt="Windows" /> <strong>Windows</strong><br />
+      <img src="assets/icons/windows11-original.svg" width="24" height="24" align="absmiddle" alt="Windows" /> <strong>Windows</strong><br />
       <img src="assets/bars/99.svg" alt="99%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain.svg" width="24" height="24" align="absmiddle" alt="Android" /> <strong>Android</strong><br />
+      <img src="assets/icons/android-plain.svg" width="24" height="24" align="absmiddle" alt="Android" /> <strong>Android</strong><br />
       <img src="assets/bars/95.svg" alt="95%" />
     </td>
     <td width="280">
@@ -460,7 +460,7 @@ It's constantly being updated—including the documentation.
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="24" height="24" align="absmiddle" alt="Linux Distros" /> <strong>Linux Distros</strong><br />
+      <img src="assets/icons/linux-original.svg" width="24" height="24" align="absmiddle" alt="Linux Distros" /> <strong>Linux Distros</strong><br />
       <img src="assets/bars/80.svg" alt="80%" />
     </td>
     <td width="280">
@@ -474,11 +474,11 @@ It's constantly being updated—including the documentation.
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" width="24" height="24" align="absmiddle" alt="macOS" /> <strong>macOS</strong><br />
+      <img src="assets/icons/apple-original.svg" width="24" height="24" align="absmiddle" alt="macOS" /> <strong>macOS</strong><br />
       <img src="assets/bars/75.svg" alt="75%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" width="24" height="24" align="absmiddle" alt="iOS" /> <strong>iOS</strong><br />
+      <img src="assets/icons/apple-original.svg" width="24" height="24" align="absmiddle" alt="iOS" /> <strong>iOS</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280"></td>
@@ -523,7 +523,7 @@ It's constantly being updated—including the documentation.
 <table>
   <tr>
     <td width="280">
-      <img src="https://cdn.simpleicons.org/obsidian" width="24" height="24" align="absmiddle" alt="Obsidian" /> <strong>Obsidian</strong><br />
+      <img src="assets/icons/obsidian.svg" width="24" height="24" align="absmiddle" alt="Obsidian" /> <strong>Obsidian</strong><br />
       <img src="assets/bars/90.svg" alt="90%" />
     </td>
     <td width="280">
@@ -537,21 +537,21 @@ It's constantly being updated—including the documentation.
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="24" height="24" align="absmiddle" alt="Jira" /> <strong>Jira</strong><br />
+      <img src="assets/icons/jira-original.svg" width="24" height="24" align="absmiddle" alt="Jira" /> <strong>Jira</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" width="24" height="24" align="absmiddle" alt="Trello" /> <strong>Trello</strong><br />
+      <img src="assets/icons/trello-original.svg" width="24" height="24" align="absmiddle" alt="Trello" /> <strong>Trello</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg" width="24" height="24" align="absmiddle" alt="Slack" /> <strong>Slack</strong><br />
+      <img src="assets/icons/slack-original.svg" width="24" height="24" align="absmiddle" alt="Slack" /> <strong>Slack</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.simpleicons.org/googlechat" width="24" height="24" align="absmiddle" alt="Google Chat" /> <strong>Google Chat</strong><br />
+      <img src="assets/icons/googlechat.svg" width="24" height="24" align="absmiddle" alt="Google Chat" /> <strong>Google Chat</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
@@ -559,21 +559,21 @@ It's constantly being updated—including the documentation.
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
-      <img src="https://cdn.simpleicons.org/google" width="24" height="24" align="absmiddle" alt="Google Workspace" /> <strong>Google Workspace</strong><br />
+      <img src="assets/icons/google.svg" width="24" height="24" align="absmiddle" alt="Google Workspace" /> <strong>Google Workspace</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
   </tr>
   <tr>
     <td width="280">
-      <img src="https://cdn.simpleicons.org/libreoffice" width="24" height="24" align="absmiddle" alt="LibreOffice" /> <strong>LibreOffice</strong><br />
+      <img src="assets/icons/libreoffice.svg" width="24" height="24" align="absmiddle" alt="LibreOffice" /> <strong>LibreOffice</strong><br />
       <img src="assets/bars/70.svg" alt="70%" />
     </td>
     <td width="280">
-      <img src="https://cdn.simpleicons.org/apacheopenoffice" width="24" height="24" align="absmiddle" alt="OpenOffice" /> <strong>OpenOffice</strong><br />
+      <img src="assets/icons/apacheopenoffice.svg" width="24" height="24" align="absmiddle" alt="OpenOffice" /> <strong>OpenOffice</strong><br />
       <img src="assets/bars/60.svg" alt="60%" />
     </td>
     <td width="280">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" width="24" height="24" align="absmiddle" alt="Notion" /> <strong>Notion</strong><br />
+      <img src="assets/icons/notion-original.svg" width="24" height="24" align="absmiddle" alt="Notion" /> <strong>Notion</strong><br />
       <img src="assets/bars/50.svg" alt="50%" />
     </td>
   </tr>
